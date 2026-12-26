@@ -94,6 +94,7 @@ Every catalog variant has at least two **new** fixture offers (DE MediaMarkt + T
 | `src/gp_price_intel/explanation/` | Plain-language why |
 | `src/gp_price_intel/alternatives/` | Guarded close alternatives |
 | `src/gp_price_intel/orchestrator/` | End-to-end search session |
+| `src/gp_price_intel/evaluation/` | Scores listing matching on a labelled test set ([results](docs/evaluation.md)) |
 | `src/gp_price_intel/api/` | FastAPI routes |
 | `src/gp_price_intel/web/` | Search, loading, Decision Page + alternatives |
 | `data/catalog/` | Seed categories / families / variants |
